@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280">
+<title>The law in Austria</title>
+<style>:root {
+  --pine: #12382d;
+  --deep: #0b241c;
+  --moss: #2c5547;
+  --fawn: #f3e2c9;
+  --sand: #dfc9a8;
+  --paper: #ffffff;
+  --ink: #14231e;
+  --soft: #46584f;
+  --orange: #f97316;
+  --rust: #ad3a08;
+  --peach: #ffb37f;
+  --head: "SF Pro Rounded", ui-rounded, "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; }
+body { font: 400 25px/1.42 var(--body); color: var(--ink); background: var(--paper); }
+h1, h2, h3, p, ul, ol, dl, dd, dt, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+p, li { text-wrap: pretty; }
+h1 { font: 700 54px/1.06 var(--head); letter-spacing: -0.015em; text-wrap: balance; }
+h2 { font: 700 30px/1.15 var(--head); letter-spacing: -0.005em; }
+strong { font-weight: 650; }
+img, video { display: block; }
+.slide { position: relative; width: 1280px; height: 720px; overflow: hidden; background: var(--paper); }
+.pine { background: var(--pine); color: #fff; }
+.fawn { background: var(--fawn); }
+.pad { padding: 56px 64px; }
+.photo { position: absolute; top: 0; height: 720px; object-fit: cover; }
+.panel { position: absolute; top: 0; height: 720px; padding: 0 64px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+.slide .figure { font: 700 96px/0.95 var(--head); letter-spacing: -0.03em; color: var(--rust); }
+.slide .pine .figure, .slide.pine .figure { color: var(--peach); }
+.small { font-size: 20px; line-height: 1.4; color: var(--soft); }
+.pine .small { color: #d5e4dc; }
+.list { display: grid; gap: 16px; }
+.list li { position: relative; padding-left: 32px; }
+.list li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 18px; height: 5px; border-radius: 3px; background: var(--orange); }
+
+/* a clip with its reading beside it */
+.clip { position: absolute; left: 64px; top: 168px; width: 800px; height: 450px; border-radius: 14px; background: var(--deep); object-fit: cover; }
+.reading { position: absolute; left: 908px; top: 168px; width: 308px; height: 450px; display: flex; flex-direction: column; justify-content: center; gap: 22px; font-size: 24px; }
+.reading .lead { font: 700 36px/1.14 var(--head); color: var(--rust); text-wrap: balance; }
+
+/* names of the parts on a clip, drawn by clip-labels.js */
+.tags { position: absolute; left: 64px; top: 168px; width: 800px; height: 450px; pointer-events: none; }
+.tags svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.tags line { stroke: var(--deep); stroke-width: 2.5; }
+.tags line.back { stroke: #ffffffb0; stroke-width: 6; stroke-linecap: round; }
+.tags circle { fill: var(--orange); stroke: #fff; stroke-width: 2.5; }
+.tags span { position: absolute; transform: translate(-50%, -50%); padding: 3px 11px 4px; border-radius: 7px; background: var(--deep); color: #fff; font-size: 20px; line-height: 1.35; font-weight: 600; white-space: nowrap; }
+.tags g, .tags span { opacity: 0; transition: opacity .25s; }
+.tags g.on, .tags span.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .tags g, .tags span { transition: none; } }
+
+/* sliders carry the orange training line */
+input[type="range"] { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 48px; margin: 0; background: transparent; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: var(--orange); }
+input[type="range"]::-moz-range-track { height: 8px; border-radius: 4px; background: var(--orange); }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 38px; height: 38px; margin-top: -15px; border: 6px solid var(--orange); border-radius: 50%; background: #fff; box-shadow: 0 2px 8px #0b241c55; }
+input[type="range"]::-moz-range-thumb { width: 26px; height: 26px; border: 6px solid var(--orange); border-radius: 50%; background: #fff; box-shadow: 0 2px 8px #0b241c55; }
+:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; border-radius: 6px; }
+.pine :focus-visible { outline-color: var(--peach); }
+
+/* the two models */
+.gl { position: absolute; left: 64px; top: 138px; width: 800px; height: 452px; overflow: hidden; border-radius: 14px; background: radial-gradient(#2a5446, #0c211a); cursor: grab; touch-action: none; }
+.gl:active { cursor: grabbing; }
+.gl canvas { display: block; }
+.gl span { position: absolute; left: 0; top: 0; padding: 4px 12px; border-radius: 7px; background: #0b1f18e0; color: #fff; font-size: 20px; font-weight: 600; white-space: nowrap; pointer-events: none; }
+.gl span[hidden] { display: none; }
+.under { position: absolute; left: 64px; top: 606px; width: 800px; font-size: 21px; }
+.under label { display: block; }
+</style>
+<style>
+.law { position: absolute; left: 64px; right: 64px; top: 186px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; }
+.law::before { content: ""; position: absolute; left: 0; right: -64px; top: 13px; height: 6px; border-radius: 3px; background: var(--orange); }
+.law li { position: relative; padding-top: 62px; font-size: 25px; line-height: 1.38; }
+.law li::before { content: ""; position: absolute; left: 0; top: 0; width: 32px; height: 32px; border: 6px solid var(--orange); border-radius: 50%; background: #fff; }
+.law h2 { margin-bottom: 12px; color: var(--rust); }
+.foot { position: absolute; left: 64px; right: 64px; bottom: 48px; padding-top: 22px; border-top: 1px solid var(--sand); display: grid; gap: 8px; font-size: 21px; }
+</style>
+</head>
+<body>
+<main class="slide pad">
+  <h1>The law in Austria</h1>
+  <ol class="law">
+    <li><h2>Before the dog</h2><p>Theory course, at least 4 hours, in the Bundesland where you live.</p></li>
+    <li><h2>Within one month</h2><p>Register the dog in the national pet database (Heimtierdatenbank). A puppy gets its microchip by the 12th week of life.</p></li>
+    <li><h2>Within 12 months</h2><p>Practical unit, 2 hours, together with your own dog. It has to be at least 6 months old.</p></li>
+  </ol>
+  <div class="foot">
+    <p>Both courses form the Sachkundenachweis, compulsory since 1 July 2026. Some people are exempt, for example those who already keep a registered dog.</p>
+    <p class="small">Read on 28 December 2026 at wien.gv.at, sozialministerium.gv.at, oesterreich.gv.at and ris.bka.gv.at</p>
+  </div>
+</main>
+</body>
+</html>

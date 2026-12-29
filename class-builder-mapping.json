@@ -1,0 +1,846 @@
+{
+  "schema": "class-builder-mapping/1",
+  "type": "health",
+  "slug": "my-first-dog-a-new-puppy",
+  "course": {
+    "title": "My First Dog: A New Puppy",
+    "description": "Eight modules from the week before your puppy arrives to the first year together: a home that is ready, the first weeks, food, body language, training, walks by age, health in two 3D models and a plan on one page. A Whippet, a Jack Russell Terrier and a Dachshund show where breeds differ. You learn what is well studied, what nobody has tested, and which questions belong to your vet.\n\nThe woman in the first film does not exist: her picture, her film and her voice are made with AI. This class does not replace advice from your vet.\n\nSlides, clips and texts by integrations.at, opening film by EA Projektentwicklung.",
+    "language": "en",
+    "level": "Beginner",
+    "audience": [
+      "People in Austria who are getting their first dog",
+      "Families with a Whippet, Jack Russell Terrier or Dachshund puppy"
+    ],
+    "image": "assets/class-image.webp",
+    "lastUpdated": "2026-12-29",
+    "free": true,
+    "tags": [
+      "Dogs",
+      "Puppies",
+      "Beginners"
+    ],
+    "setupRequirements": []
+  },
+  "modules": [
+    {
+      "number": 1,
+      "id": "before-the-puppy-arrives",
+      "title": "Before the puppy arrives",
+      "topics": [
+        {
+          "id": "before-the-puppy-arrives/1",
+          "title": "A sleeping place, gates and safe cables"
+        },
+        {
+          "id": "before-the-puppy-arrives/2",
+          "title": "Choosing a vet before day one"
+        },
+        {
+          "id": "before-the-puppy-arrives/3",
+          "title": "Four questions for the breeder"
+        },
+        {
+          "id": "before-the-puppy-arrives/4",
+          "title": "Theory course and practical unit in Austria"
+        },
+        {
+          "id": "before-the-puppy-arrives/5",
+          "title": "Microchip and national pet database"
+        }
+      ],
+      "slides": [
+        "slides/01-00.html",
+        "slides/01-01.html",
+        "slides/01-02.html",
+        {
+          "file": "slides/01-03.html",
+          "sources": [
+            {
+              "title": "Whippet, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/medium-dogs/whippet"
+            }
+          ]
+        },
+        {
+          "file": "slides/01-04.html",
+          "sources": [
+            {
+              "title": "Sachkundenachweis, Stadt Wien",
+              "url": "https://www.wien.gv.at/zusammenleben/sachkundenachweis-tierhaltung"
+            },
+            {
+              "title": "Sachkundenachweis, Sozialministerium",
+              "url": "https://www.sozialministerium.gv.at/Services/Aktuelles/archiv-2026/sachkundenachweis-tierhalterinnen.html"
+            },
+            {
+              "title": "BGBl. II Nr. 144/2026, Rechtsinformationssystem des Bundes",
+              "url": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_144/BGBLA_2026_II_144.pdf"
+            },
+            {
+              "title": "Registrierung von Hunden, oesterreich.gv.at",
+              "url": "https://www.oesterreich.gv.at/de/themen/reisen_und_freizeit/haustiere/1/Seite.741000.html"
+            }
+          ]
+        }
+      ],
+      "narration": [
+        "narration/01-00.md",
+        "narration/01-01.md",
+        "narration/01-02.md",
+        "narration/01-03.md",
+        "narration/01-04.md"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "first-weeks-at-home",
+      "title": "The first weeks at home",
+      "topics": [
+        {
+          "id": "first-weeks-at-home/1",
+          "title": "How much a puppy sleeps"
+        },
+        {
+          "id": "first-weeks-at-home/2",
+          "title": "Day by day through the first week"
+        },
+        {
+          "id": "first-weeks-at-home/3",
+          "title": "First vet visit"
+        },
+        {
+          "id": "first-weeks-at-home/4",
+          "title": "Touching paws, ears and mouth"
+        },
+        {
+          "id": "first-weeks-at-home/5",
+          "title": "House training without punishment"
+        }
+      ],
+      "slides": [
+        {
+          "file": "slides/02-01.html",
+          "sources": [
+            {
+              "title": "Why does my puppy sleep so much, The Kennel Club",
+              "url": "https://www.royalkennelclub.com/health-and-dog-care/health-dog-care/health/health-and-care/a-z-of-health-and-care-issues/why-does-my-puppy-sleep-so-much/"
+            },
+            {
+              "title": "Exercising your puppy, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/exercising-your-puppy"
+            }
+          ]
+        },
+        {
+          "file": "slides/02-02.html",
+          "sources": [
+            {
+              "title": "Toilet training your puppy, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/toilet-training-your-puppy"
+            },
+            {
+              "title": "Position Statement on Puppy Socialization, AVSAB",
+              "url": "https://indoorpet.osu.edu/sites/default/files/imce/Puppy_Socialization_Position_download_-_10-4-14.pdf"
+            }
+          ]
+        },
+        {
+          "file": "slides/02-03.html",
+          "sources": [
+            {
+              "title": "Toilet training your puppy, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/toilet-training-your-puppy"
+            }
+          ]
+        }
+      ],
+      "narration": [
+        "narration/02-01.md",
+        "narration/02-02.md",
+        "narration/02-03.md"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "barf-cans-or-dry-food",
+      "title": "BARF, cans or dry food",
+      "topics": [
+        {
+          "id": "barf-cans-or-dry-food/1",
+          "title": "Complete food and food for growth"
+        },
+        {
+          "id": "barf-cans-or-dry-food/2",
+          "title": "Raw, canned and dry compared"
+        },
+        {
+          "id": "barf-cans-or-dry-food/3",
+          "title": "Germs and imbalances in raw rations"
+        },
+        {
+          "id": "barf-cans-or-dry-food/4",
+          "title": "Meals per day by age"
+        },
+        {
+          "id": "barf-cans-or-dry-food/5",
+          "title": "Changing the food over a week"
+        }
+      ],
+      "slides": [
+        {
+          "file": "slides/03-01.html",
+          "sources": [
+            {
+              "title": "Regulation (EC) No 767/2009, German text, Article 3, EUR-Lex",
+              "url": "https://eur-lex.europa.eu/eli/reg/2009/767/2018-12-26/deu"
+            },
+            {
+              "title": "Feeding Practices in Small Animals, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/feeding-practices-in-small-animals"
+            },
+            {
+              "title": "Statement on Risks of Raw Meat-Based Diets, WSAVA",
+              "url": "https://wsava.org/wp-content/uploads/2020/05/WSAVA-Global-Nutrition-Committee-Statement-on-Risks-of-Raw-Meat.pdf"
+            }
+          ]
+        },
+        {
+          "file": "slides/03-02.html",
+          "sources": [
+            {
+              "title": "Dog and Cat Foods, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/dog-and-cat-foods"
+            },
+            {
+              "title": "Proper Storage of Pet Food and Treats, FDA",
+              "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/proper-storage-pet-food-treats"
+            }
+          ]
+        },
+        {
+          "file": "slides/03-03.html",
+          "sources": [
+            {
+              "title": "Bone and raw food rations in adult dogs, British Journal of Nutrition 2011",
+              "url": "https://www.cambridge.org/core/journals/british-journal-of-nutrition/article/intake-of-minerals-trace-elements-and-vitamins-in-bone-and-raw-food-rations-in-adult-dogs/7520574DA173F4DB29330A6F858DE0E0"
+            },
+            {
+              "title": "Statement on Risks of Raw Meat-Based Diets, WSAVA",
+              "url": "https://wsava.org/wp-content/uploads/2020/05/WSAVA-Global-Nutrition-Committee-Statement-on-Risks-of-Raw-Meat.pdf"
+            },
+            {
+              "title": "Dog and Cat Foods, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/dog-and-cat-foods"
+            }
+          ]
+        },
+        {
+          "file": "slides/03-04.html",
+          "sources": [
+            {
+              "title": "Feeding Practices in Small Animals, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/feeding-practices-in-small-animals"
+            },
+            {
+              "title": "How do I switch my pet's food?, Tufts University",
+              "url": "https://sites.tufts.edu/petfoodology/2019/11/24/how-do-i-switch-my-pets-food/"
+            }
+          ]
+        }
+      ],
+      "narration": [
+        "narration/03-01.md",
+        "narration/03-02.md",
+        "narration/03-03.md",
+        "narration/03-04.md"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "reading-your-dog",
+      "title": "Reading your dog",
+      "topics": [
+        {
+          "id": "reading-your-dog/1",
+          "title": "Turning the head away"
+        },
+        {
+          "id": "reading-your-dog/2",
+          "title": "Licking the nose"
+        },
+        {
+          "id": "reading-your-dog/3",
+          "title": "The play bow and good play"
+        },
+        {
+          "id": "reading-your-dog/4",
+          "title": "What studies say about calming signals"
+        },
+        {
+          "id": "reading-your-dog/5",
+          "title": "Why growling is never punished"
+        }
+      ],
+      "slides": [
+        {
+          "file": "slides/04-01.html",
+          "sources": [
+            {
+              "title": "Dogs' behaviour towards threatening and neutral humans, Animal Cognition 2023",
+              "url": "https://europepmc.org/article/MED/36662320"
+            }
+          ]
+        },
+        {
+          "file": "slides/04-02.html",
+          "sources": [
+            {
+              "title": "Dogs' behaviour towards threatening and neutral humans, Animal Cognition 2023",
+              "url": "https://europepmc.org/article/MED/36662320"
+            }
+          ]
+        },
+        {
+          "file": "slides/04-03.html",
+          "sources": [
+            {
+              "title": "Play Bows in Dog and Wolf Puppies, PLOS ONE 2016",
+              "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0168570"
+            }
+          ]
+        },
+        {
+          "file": "slides/04-04.html",
+          "sources": [
+            {
+              "title": "Dogs' behaviour towards threatening and neutral humans, Animal Cognition 2023",
+              "url": "https://europepmc.org/article/MED/36662320"
+            },
+            {
+              "title": "Position Statement on Punishment, AVSAB",
+              "url": "https://indoorpet.osu.edu/sites/default/files/imce/Punishment_Position_Statement-download_-_10-6-14.pdf"
+            }
+          ]
+        }
+      ],
+      "narration": [
+        "narration/04-01.md",
+        "narration/04-02.md",
+        "narration/04-03.md",
+        "narration/04-04.md"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "socialisation-and-first-training",
+      "title": "Socialisation and first training",
+      "topics": [
+        {
+          "id": "socialisation-and-first-training/1",
+          "title": "The first three months"
+        },
+        {
+          "id": "socialisation-and-first-training/2",
+          "title": "New impressions in small portions"
+        },
+        {
+          "id": "socialisation-and-first-training/3",
+          "title": "Puppy class before the last vaccination"
+        },
+        {
+          "id": "socialisation-and-first-training/4",
+          "title": "Places to avoid for now"
+        },
+        {
+          "id": "socialisation-and-first-training/5",
+          "title": "Recall in four steps"
+        }
+      ],
+      "slides": [
+        {
+          "file": "slides/05-01.html",
+          "sources": [
+            {
+              "title": "Position Statement on Puppy Socialization, AVSAB",
+              "url": "https://indoorpet.osu.edu/sites/default/files/imce/Puppy_Socialization_Position_download_-_10-4-14.pdf"
+            }
+          ]
+        },
+        {
+          "file": "slides/05-02.html",
+          "sources": [
+            {
+              "title": "Position Statement on Puppy Socialization, AVSAB",
+              "url": "https://indoorpet.osu.edu/sites/default/files/imce/Puppy_Socialization_Position_download_-_10-4-14.pdf"
+            },
+            {
+              "title": "Exercising your puppy, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/exercising-your-puppy"
+            }
+          ]
+        },
+        {
+          "file": "slides/05-03.html",
+          "sources": [
+            {
+              "title": "Training your puppy basic commands, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/basic-training-for-puppies"
+            }
+          ]
+        }
+      ],
+      "narration": [
+        "narration/05-01.md",
+        "narration/05-02.md",
+        "narration/05-03.md"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "how-far-at-what-age",
+      "title": "How far at what age",
+      "topics": [
+        {
+          "id": "how-far-at-what-age/1",
+          "title": "Sleep and walks from 2 to 18 months"
+        },
+        {
+          "id": "how-far-at-what-age/2",
+          "title": "What is behind the five-minute rule"
+        },
+        {
+          "id": "how-far-at-what-age/3",
+          "title": "Whippet: sprints in a fenced area"
+        },
+        {
+          "id": "how-far-at-what-age/4",
+          "title": "Jack Russell Terrier: walks and head work"
+        },
+        {
+          "id": "how-far-at-what-age/5",
+          "title": "Dachshund: walks without leaps"
+        },
+        {
+          "id": "how-far-at-what-age/6",
+          "title": "Jogging and cycling only when grown"
+        }
+      ],
+      "slides": [
+        {
+          "file": "slides/06-01.html",
+          "sources": [
+            {
+              "title": "Why does my puppy sleep so much, The Kennel Club",
+              "url": "https://www.royalkennelclub.com/health-and-dog-care/health-dog-care/health/health-and-care/a-z-of-health-and-care-issues/why-does-my-puppy-sleep-so-much/"
+            },
+            {
+              "title": "Exercising your puppy, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/exercising-your-puppy"
+            },
+            {
+              "title": "Whippet, The Kennel Club",
+              "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/whippet/"
+            },
+            {
+              "title": "Jack Russell Terrier, The Kennel Club",
+              "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/jack-russell-terrier/"
+            },
+            {
+              "title": "Dachshund (Smooth Haired), The Kennel Club",
+              "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/dachshund-smooth-haired/"
+            }
+          ]
+        },
+        {
+          "file": "slides/06-02.html",
+          "sources": [
+            {
+              "title": "Whippet, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/medium-dogs/whippet"
+            },
+            {
+              "title": "Jack Russell Terrier, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/small-dogs/jack-russell-terrier"
+            },
+            {
+              "title": "Intervertebral disc disease, Cornell University",
+              "url": "https://www.vet.cornell.edu/departments/riney-canine-health-center/canine-health-information/intervertebral-disc-disease"
+            },
+            {
+              "title": "Whippet, The Kennel Club",
+              "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/whippet/"
+            },
+            {
+              "title": "Jack Russell Terrier, The Kennel Club",
+              "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/terrier/jack-russell-terrier/"
+            },
+            {
+              "title": "Dachshund (Smooth Haired), The Kennel Club",
+              "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/dachshund-smooth-haired/"
+            }
+          ]
+        },
+        {
+          "file": "slides/06-03.html",
+          "sources": [
+            {
+              "title": "Exercising your puppy, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/exercising-your-puppy"
+            }
+          ]
+        }
+      ],
+      "narration": [
+        "narration/06-01.md",
+        "narration/06-02.md",
+        "narration/06-03.md"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "health-in-3d",
+      "title": "Health in 3D",
+      "topics": [
+        {
+          "id": "health-in-3d/1",
+          "title": "3D model of a Dachshund's disc"
+        },
+        {
+          "id": "health-in-3d/2",
+          "title": "3D model of a growing leg bone"
+        },
+        {
+          "id": "health-in-3d/3",
+          "title": "Weight, teeth and vaccination in year one"
+        },
+        {
+          "id": "health-in-3d/4",
+          "title": "Cleaning the teeth"
+        },
+        {
+          "id": "health-in-3d/5",
+          "title": "Trimming the claws without hurting the quick"
+        },
+        {
+          "id": "health-in-3d/6",
+          "title": "When to contact a vet, when it is exaggerating"
+        }
+      ],
+      "slides": [
+        {
+          "file": "slides/07-01.html",
+          "sources": [
+            {
+              "title": "Intervertebral disc disease, Cornell University",
+              "url": "https://www.vet.cornell.edu/departments/riney-canine-health-center/canine-health-information/intervertebral-disc-disease"
+            },
+            {
+              "title": "IVDD, slipped disc in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/ivddslipped-disc-in-dogs"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-02.html",
+          "sources": [
+            {
+              "title": "DachsLife 2015, Canine Genetics and Epidemiology 2016",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5097381"
+            },
+            {
+              "title": "Intervertebral disc disease, Cornell University",
+              "url": "https://www.vet.cornell.edu/departments/riney-canine-health-center/canine-health-information/intervertebral-disc-disease"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-03.html",
+          "sources": [
+            {
+              "title": "Tibial Fractures in Growing Dogs, American College of Veterinary Surgeons",
+              "url": "https://www.acvs.org/small-animal/tibial-fractures-in-growing-dogs/"
+            },
+            {
+              "title": "Feeding Practices in Small Animals, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/feeding-practices-in-small-animals"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-04.html",
+          "sources": [
+            {
+              "title": "Feeding Practices in Small Animals, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/management-and-nutrition/nutrition-small-animals/feeding-practices-in-small-animals"
+            },
+            {
+              "title": "Body Condition Score, WSAVA chart at Ohio State University",
+              "url": "https://vmc.vet.osu.edu/sites/default/files/documents/wsava-bcs-chart-dogs-cats.pdf"
+            },
+            {
+              "title": "Dental Development of Dogs, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/dental-development-of-dogs"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-05.html",
+          "sources": [
+            {
+              "title": "Global Dental Guidelines, WSAVA",
+              "url": "https://wsava.org/wp-content/uploads/2020/01/Dental-Guidleines-for-endorsement_0.pdf"
+            },
+            {
+              "title": "Periodontal Disease in Small Animals, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/digestive-system/dentistry/periodontal-disease-in-small-animals"
+            },
+            {
+              "title": "Dental Disorders of Dogs, MSD Veterinary Manual",
+              "url": "https://www.msdvetmanual.com/dog-owners/digestive-disorders-of-dogs/dental-disorders-of-dogs"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-06.html",
+          "sources": [
+            {
+              "title": "Global Dental Guidelines, WSAVA",
+              "url": "https://wsava.org/wp-content/uploads/2020/01/Dental-Guidleines-for-endorsement_0.pdf"
+            },
+            {
+              "title": "Toothbrushing sheet for owners, WSAVA",
+              "url": "https://wsava.org/wp-content/uploads/2022/06/GDC-Toothbrushing-Toolkit-1.pdf"
+            },
+            {
+              "title": "Brushing Teeth in Dogs, VCA Animal Hospitals",
+              "url": "https://vcahospitals.com/know-your-pet/brushing-teeth-in-dogs"
+            },
+            {
+              "title": "Xylitol is dangerous for dogs, FDA",
+              "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-07.html",
+          "sources": [
+            {
+              "title": "Veterinary Histology, Ohio State University",
+              "url": "https://ohiostate.pressbooks.pub/vethisto/?p=203"
+            },
+            {
+              "title": "How to clip your dog's nails, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/other-veterinary-advice/how-to-clip-your-dog-s-nails"
+            },
+            {
+              "title": "Krallen schneiden, Bundesverband Praktizierender Tierärzte bei ZDFheute",
+              "url": "https://www.zdfheute.de/ratgeber/hund-katze-krallen-schneiden-100.html"
+            },
+            {
+              "title": "Nails, Dogs Trust",
+              "url": "https://www.dogstrust.org.uk/dog-advice/health-wellbeing/at-home/nails"
+            },
+            {
+              "title": "Cutting claws, AniCura",
+              "url": "https://www.anicura.de/en/leistungen/hund/cut-claws/"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-08.html",
+          "sources": [
+            {
+              "title": "How to clip a dog's nails, Washington State University",
+              "url": "https://hospital.vetmed.wsu.edu/2026/02/25/how-to-clip-a-dogs-nails/"
+            },
+            {
+              "title": "Maintenance of your dog's nails, Australian Veterinary Association",
+              "url": "https://www.vetvoice.com.au/ec/pet-ownership/maintenance-of-your-dogs-nails/"
+            },
+            {
+              "title": "How to clip your dog's nails, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/other-veterinary-advice/how-to-clip-your-dog-s-nails"
+            },
+            {
+              "title": "Cutting claws, AniCura",
+              "url": "https://www.anicura.de/en/leistungen/hund/cut-claws/"
+            },
+            {
+              "title": "Nails, Dogs Trust",
+              "url": "https://www.dogstrust.org.uk/dog-advice/health-wellbeing/at-home/nails"
+            },
+            {
+              "title": "Canine Welfare Science, Purdue University",
+              "url": "https://caninewelfare.centers.purdue.edu/?p=10970"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-09.html",
+          "sources": [
+            {
+              "title": "Notfälle erkennen und Erste Hilfe beim Hund, Vetmeduni Wien",
+              "url": "https://www.vetmeduni.ac.at/fileadmin/v/oeuk/Presse/2023/TippsFuersTier_ErsteHilfe_Hunde_2023.pdf"
+            },
+            {
+              "title": "When to go to the ER, Cornell University",
+              "url": "https://riney.vet.cornell.edu/member-benefits-health-tips/when-to-go-to-the-er-june-2025"
+            },
+            {
+              "title": "First aid: poisonous substances, Cornell University",
+              "url": "https://www.vet.cornell.edu/departments/riney-canine-health-center/canine-health-information/first-aid-poisonous-substances"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-10.html",
+          "sources": [
+            {
+              "title": "Notfälle erkennen und Erste Hilfe beim Hund, Vetmeduni Wien",
+              "url": "https://www.vetmeduni.ac.at/fileadmin/v/oeuk/Presse/2023/TippsFuersTier_ErsteHilfe_Hunde_2023.pdf"
+            },
+            {
+              "title": "Limping and stiffness in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/limping-and-stiffness-in-dogs"
+            },
+            {
+              "title": "My dog isn't eating properly, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-dog-isn-t-eating-properly"
+            },
+            {
+              "title": "Vomiting in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/vomiting-in-dogs"
+            },
+            {
+              "title": "Diarrhoea in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/diarrhoea-in-dogs"
+            },
+            {
+              "title": "Coughing in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/coughing-in-dogs"
+            },
+            {
+              "title": "Vomiting and diarrhoea in dogs, Blue Cross",
+              "url": "https://www.bluecross.org.uk/advice/dog/health-and-injuries/vomiting-and-diarrhoea-in-dogs"
+            },
+            {
+              "title": "When to see a veterinarian for a dog's stomach ache, Texas A&M University",
+              "url": "https://vetmed.tamu.edu/news/pet-talk/dogs-stomach-ache/"
+            }
+          ]
+        },
+        {
+          "file": "slides/07-11.html",
+          "sources": [
+            {
+              "title": "Do dogs dream?, Blue Cross",
+              "url": "https://www.bluecross.org.uk/advice/dog/behaviour-and-training/do-dogs-dream"
+            },
+            {
+              "title": "Seizures and epilepsy in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/seizures-in-dogs"
+            },
+            {
+              "title": "Is my pet having seizures?, University of Illinois",
+              "url": "https://vetmed.illinois.edu/pet-health-columns/is-my-pet-having-seizures/"
+            },
+            {
+              "title": "Sneezing in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/sneezing-in-dogs"
+            },
+            {
+              "title": "Coughing in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/coughing-in-dogs"
+            },
+            {
+              "title": "Vomiting in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/vomiting-in-dogs"
+            },
+            {
+              "title": "Diarrhoea in dogs, PDSA",
+              "url": "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/diarrhoea-in-dogs"
+            },
+            {
+              "title": "Vomiting and diarrhoea in dogs, Blue Cross",
+              "url": "https://www.bluecross.org.uk/advice/dog/health-and-injuries/vomiting-and-diarrhoea-in-dogs"
+            },
+            {
+              "title": "When to see a veterinarian for a dog's stomach ache, Texas A&M University",
+              "url": "https://vetmed.tamu.edu/news/pet-talk/dogs-stomach-ache/"
+            }
+          ]
+        }
+      ],
+      "narration": [
+        "narration/07-01.md",
+        "narration/07-02.md",
+        "narration/07-03.md",
+        "narration/07-04.md",
+        "narration/07-05.md",
+        "narration/07-06.md",
+        "narration/07-07.md",
+        "narration/07-08.md",
+        "narration/07-09.md",
+        "narration/07-10.md",
+        "narration/07-11.md"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "adolescence-and-your-plan",
+      "title": "Adolescence and your plan",
+      "topics": [
+        {
+          "id": "adolescence-and-your-plan/1",
+          "title": "Why the recall fails for a while"
+        },
+        {
+          "id": "adolescence-and-your-plan/2",
+          "title": "Back to the long line"
+        },
+        {
+          "id": "adolescence-and-your-plan/3",
+          "title": "Fear in adolescence"
+        },
+        {
+          "id": "adolescence-and-your-plan/4",
+          "title": "Neutering questions for your vet"
+        },
+        {
+          "id": "adolescence-and-your-plan/5",
+          "title": "Your plan on one page"
+        }
+      ],
+      "slides": [
+        {
+          "file": "slides/08-01.html",
+          "sources": [
+            {
+              "title": "Teenage dogs, Newcastle University",
+              "url": "https://www.ncl.ac.uk/press/articles/archive/2020/05/teenagedogs/"
+            },
+            {
+              "title": "Position Statement on Puppy Socialization, AVSAB",
+              "url": "https://indoorpet.osu.edu/sites/default/files/imce/Puppy_Socialization_Position_download_-_10-4-14.pdf"
+            }
+          ]
+        },
+        {
+          "file": "slides/08-02.html",
+          "sources": [
+            {
+              "title": "Neuter status and disc herniation in Dachshunds, Canine Genetics and Epidemiology 2018",
+              "url": "https://europepmc.org/article/PMC/PMC6236875"
+            }
+          ]
+        },
+        "slides/08-03.html"
+      ],
+      "narration": [
+        "narration/08-01.md",
+        "narration/08-02.md",
+        "narration/08-03.md"
+      ]
+    }
+  ]
+}

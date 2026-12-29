@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280">
+<title>Before the puppy moves in</title>
+<style>
+:root { --pine: #12382d; --deep: #0b241c; --ink: #14231e; --orange: #f97316; --peach: #ffb37f;
+  --head: "SF Pro Rounded", ui-rounded, "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; }
+body { font: 400 27px/1.42 var(--body); color: #fff; background: var(--pine); }
+h1, ul { margin: 0; padding: 0; }
+.film { position: absolute; left: 0; top: 0; width: 551px; height: 720px; display: block; background: var(--deep); object-fit: cover; }
+.panel { position: absolute; left: 551px; right: 0; top: 0; height: 720px; padding: 0 72px; display: flex; flex-direction: column; justify-content: center; gap: 36px; }
+h1 { font: 700 54px/1.06 var(--head); letter-spacing: -0.015em; text-wrap: balance; }
+ul { list-style: none; display: grid; gap: 20px; }
+li { position: relative; padding-left: 34px; }
+li::before { content: ""; position: absolute; left: 0; top: .66em; width: 18px; height: 5px; border-radius: 3px; background: var(--orange); }
+.start { position: absolute; left: 24px; bottom: 24px; min-height: 64px; padding: 0 30px; border: 0; border-radius: 32px; background: var(--orange); color: #14231e; font: 700 26px/1 var(--head); cursor: pointer; }
+:focus-visible { outline: 3px solid var(--peach); outline-offset: -4px; }
+</style>
+</head>
+<body>
+<main>
+  <video class="film" src="../media/welcome.mp4" poster="../media/welcome.jpg" playsinline preload="auto" aria-label="A computer-made woman on a park bench with a young Whippet explains how to get the home ready"></video>
+  <button type="button" class="start">Play with sound</button>
+  <div class="panel">
+    <h1>Before the puppy moves in</h1>
+    <ul>
+      <li>Look at each room from 30 cm above the floor</li>
+      <li>Gate the stairs, move the cables</li>
+      <li>Save your vet's number</li>
+    </ul>
+  </div>
+</main>
+<script>
+const film = document.querySelector('.film'), start = document.querySelector('.start')
+start.onclick = () => { film.controls = true; film.play(); start.hidden = true }
+film.onended = () => { film.controls = false; start.textContent = 'Play again'; start.hidden = false }
+</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280">
+<title>Protect a long back</title>
+<style>:root {
+  --pine: #12382d;
+  --deep: #0b241c;
+  --moss: #2c5547;
+  --fawn: #f3e2c9;
+  --sand: #dfc9a8;
+  --paper: #ffffff;
+  --ink: #14231e;
+  --soft: #46584f;
+  --orange: #f97316;
+  --rust: #ad3a08;
+  --peach: #ffb37f;
+  --head: "SF Pro Rounded", ui-rounded, "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; }
+body { font: 400 25px/1.42 var(--body); color: var(--ink); background: var(--paper); }
+h1, h2, h3, p, ul, ol, dl, dd, dt, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+p, li { text-wrap: pretty; }
+h1 { font: 700 54px/1.06 var(--head); letter-spacing: -0.015em; text-wrap: balance; }
+h2 { font: 700 30px/1.15 var(--head); letter-spacing: -0.005em; }
+strong { font-weight: 650; }
+img, video { display: block; }
+.slide { position: relative; width: 1280px; height: 720px; overflow: hidden; background: var(--paper); }
+.pine { background: var(--pine); color: #fff; }
+.fawn { background: var(--fawn); }
+.pad { padding: 56px 64px; }
+.photo { position: absolute; top: 0; height: 720px; object-fit: cover; }
+.panel { position: absolute; top: 0; height: 720px; padding: 0 64px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+.slide .figure { font: 700 96px/0.95 var(--head); letter-spacing: -0.03em; color: var(--rust); }
+.slide .pine .figure, .slide.pine .figure { color: var(--peach); }
+.small { font-size: 20px; line-height: 1.4; color: var(--soft); }
+.pine .small { color: #d5e4dc; }
+.list { display: grid; gap: 16px; }
+.list li { position: relative; padding-left: 32px; }
+.list li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 18px; height: 5px; border-radius: 3px; background: var(--orange); }
+
+/* a clip with its reading beside it */
+.clip { position: absolute; left: 64px; top: 168px; width: 800px; height: 450px; border-radius: 14px; background: var(--deep); object-fit: cover; }
+.reading { position: absolute; left: 908px; top: 168px; width: 308px; height: 450px; display: flex; flex-direction: column; justify-content: center; gap: 22px; font-size: 24px; }
+.reading .lead { font: 700 36px/1.14 var(--head); color: var(--rust); text-wrap: balance; }
+
+/* names of the parts on a clip, drawn by clip-labels.js */
+.tags { position: absolute; left: 64px; top: 168px; width: 800px; height: 450px; pointer-events: none; }
+.tags svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.tags line { stroke: var(--deep); stroke-width: 2.5; }
+.tags line.back { stroke: #ffffffb0; stroke-width: 6; stroke-linecap: round; }
+.tags circle { fill: var(--orange); stroke: #fff; stroke-width: 2.5; }
+.tags span { position: absolute; transform: translate(-50%, -50%); padding: 3px 11px 4px; border-radius: 7px; background: var(--deep); color: #fff; font-size: 20px; line-height: 1.35; font-weight: 600; white-space: nowrap; }
+.tags g, .tags span { opacity: 0; transition: opacity .25s; }
+.tags g.on, .tags span.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .tags g, .tags span { transition: none; } }
+
+/* sliders carry the orange training line */
+input[type="range"] { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 48px; margin: 0; background: transparent; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: var(--orange); }
+input[type="range"]::-moz-range-track { height: 8px; border-radius: 4px; background: var(--orange); }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 38px; height: 38px; margin-top: -15px; border: 6px solid var(--orange); border-radius: 50%; background: #fff; box-shadow: 0 2px 8px #0b241c55; }
+input[type="range"]::-moz-range-thumb { width: 26px; height: 26px; border: 6px solid var(--orange); border-radius: 50%; background: #fff; box-shadow: 0 2px 8px #0b241c55; }
+:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; border-radius: 6px; }
+.pine :focus-visible { outline-color: var(--peach); }
+
+/* the two models */
+.gl { position: absolute; left: 64px; top: 138px; width: 800px; height: 452px; overflow: hidden; border-radius: 14px; background: radial-gradient(#2a5446, #0c211a); cursor: grab; touch-action: none; }
+.gl:active { cursor: grabbing; }
+.gl canvas { display: block; }
+.gl span { position: absolute; left: 0; top: 0; padding: 4px 12px; border-radius: 7px; background: #0b1f18e0; color: #fff; font-size: 20px; font-weight: 600; white-space: nowrap; pointer-events: none; }
+.gl span[hidden] { display: none; }
+.under { position: absolute; left: 64px; top: 606px; width: 800px; font-size: 21px; }
+.under label { display: block; }
+</style>
+<style>
+.risk { left: 0; width: 520px; gap: 20px; padding: 0 56px 0 64px; }
+.risk .figure { font-size: 88px; }
+.do { left: 520px; width: 760px; gap: 24px; }
+.do h2 { color: var(--rust); margin-bottom: 8px; }
+.do p { font-size: 24px; }
+</style>
+</head>
+<body>
+<main class="slide">
+  <div class="panel risk pine">
+    <p class="figure">10 to 12</p>
+    <p>times the risk of disc disease that other breeds have</p>
+    <svg width="396" height="196" viewBox="0 0 396 196" role="img" aria-label="100 dots, 19 orange and 5 striped: 19 to 24 of 100 Dachshunds show signs in their lifetime"><circle cx="9.9" cy="18.8" r="7.4" fill="#f97316"/><circle cx="29.7" cy="18.8" r="7.4" fill="#f97316"/><circle cx="49.5" cy="18.8" r="7.4" fill="#f97316"/><circle cx="69.3" cy="18.8" r="7.4" fill="#f97316"/><circle cx="89.1" cy="18.8" r="7.4" fill="#f97316"/><circle cx="108.9" cy="18.8" r="7.4" fill="#f97316"/><circle cx="128.7" cy="18.8" r="7.4" fill="#f97316"/><circle cx="148.5" cy="18.8" r="7.4" fill="#f97316"/><circle cx="168.3" cy="18.8" r="7.4" fill="#f97316"/><circle cx="188.1" cy="18.8" r="7.4" fill="#f97316"/><circle cx="207.9" cy="18.8" r="7.4" fill="#f97316"/><circle cx="227.7" cy="18.8" r="7.4" fill="#f97316"/><circle cx="247.5" cy="18.8" r="7.4" fill="#f97316"/><circle cx="267.3" cy="18.8" r="7.4" fill="#f97316"/><circle cx="287.1" cy="18.8" r="7.4" fill="#f97316"/><circle cx="306.9" cy="18.8" r="7.4" fill="#f97316"/><circle cx="326.7" cy="18.8" r="7.4" fill="#f97316"/><circle cx="346.5" cy="18.8" r="7.4" fill="#f97316"/><circle cx="366.3" cy="18.8" r="7.4" fill="#f97316"/><circle cx="386.1" cy="18.8" r="7.4" fill="#8a4a1c" stroke="#f97316" stroke-width="2"/><circle cx="9.9" cy="56.4" r="7.4" fill="#8a4a1c" stroke="#f97316" stroke-width="2"/><circle cx="29.7" cy="56.4" r="7.4" fill="#8a4a1c" stroke="#f97316" stroke-width="2"/><circle cx="49.5" cy="56.4" r="7.4" fill="#8a4a1c" stroke="#f97316" stroke-width="2"/><circle cx="69.3" cy="56.4" r="7.4" fill="#8a4a1c" stroke="#f97316" stroke-width="2"/><circle cx="89.1" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="108.9" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="128.7" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="148.5" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="168.3" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="188.1" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="207.9" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="227.7" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="247.5" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="267.3" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="287.1" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="306.9" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="326.7" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="346.5" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="366.3" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="386.1" cy="56.4" r="7.4" fill="#ffffff33"/><circle cx="9.9" cy="94" r="7.4" fill="#ffffff33"/><circle cx="29.7" cy="94" r="7.4" fill="#ffffff33"/><circle cx="49.5" cy="94" r="7.4" fill="#ffffff33"/><circle cx="69.3" cy="94" r="7.4" fill="#ffffff33"/><circle cx="89.1" cy="94" r="7.4" fill="#ffffff33"/><circle cx="108.9" cy="94" r="7.4" fill="#ffffff33"/><circle cx="128.7" cy="94" r="7.4" fill="#ffffff33"/><circle cx="148.5" cy="94" r="7.4" fill="#ffffff33"/><circle cx="168.3" cy="94" r="7.4" fill="#ffffff33"/><circle cx="188.1" cy="94" r="7.4" fill="#ffffff33"/><circle cx="207.9" cy="94" r="7.4" fill="#ffffff33"/><circle cx="227.7" cy="94" r="7.4" fill="#ffffff33"/><circle cx="247.5" cy="94" r="7.4" fill="#ffffff33"/><circle cx="267.3" cy="94" r="7.4" fill="#ffffff33"/><circle cx="287.1" cy="94" r="7.4" fill="#ffffff33"/><circle cx="306.9" cy="94" r="7.4" fill="#ffffff33"/><circle cx="326.7" cy="94" r="7.4" fill="#ffffff33"/><circle cx="346.5" cy="94" r="7.4" fill="#ffffff33"/><circle cx="366.3" cy="94" r="7.4" fill="#ffffff33"/><circle cx="386.1" cy="94" r="7.4" fill="#ffffff33"/><circle cx="9.9" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="29.7" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="49.5" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="69.3" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="89.1" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="108.9" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="128.7" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="148.5" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="168.3" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="188.1" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="207.9" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="227.7" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="247.5" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="267.3" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="287.1" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="306.9" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="326.7" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="346.5" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="366.3" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="386.1" cy="131.7" r="7.4" fill="#ffffff33"/><circle cx="9.9" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="29.7" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="49.5" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="69.3" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="89.1" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="108.9" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="128.7" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="148.5" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="168.3" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="188.1" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="207.9" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="227.7" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="247.5" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="267.3" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="287.1" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="306.9" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="326.7" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="346.5" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="366.3" cy="169.3" r="7.4" fill="#ffffff33"/><circle cx="386.1" cy="169.3" r="7.4" fill="#ffffff33"/></svg>
+    <p>19 to 24 of 100 Dachshunds show signs of it in their lifetime</p>
+  </div>
+  <div class="panel do">
+    <h1>Protect a long back</h1>
+    <div><h2>What Cornell University advises</h2><p>Keep the dog trim and fit. Walks are safe. Limit stairs and jumps on and off a sofa or bed.</p></div>
+    <div><h2>What owners of 2,031 Dachshunds reported</h2><p>Dogs with more than one hour of exercise a day had disc disease less often. So did dogs that used stairs or jumped on furniture. A survey cannot show the cause.</p></div>
+    <div><h2>Your question for the vet</h2><p>Which stairs and jumps are fine for my dog, and where do I need a ramp?</p></div>
+  </div>
+</main>
+</body>
+</html>
